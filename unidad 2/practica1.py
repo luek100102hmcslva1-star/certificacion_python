@@ -22,3 +22,24 @@ print("\nPromedio mas alto:", nombre_alumno, promedio_alto)
 print("Promedio mas bajo:", nombre_alumno, promedio_bajo)
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
